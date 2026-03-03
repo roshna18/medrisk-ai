@@ -1,5 +1,16 @@
 # MedRisk AI — Disease Risk Predictor + Lifestyle Recommender
 
+## 📸 Screenshots
+
+### Risk Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### SHAP Explainability
+![SHAP](screenshots/shap_charts.png)
+
+### Lifestyle Recommendations
+![Recommendations](screenshots/recommendations.png)
+
 A final-year AI project demonstrating multi-task deep learning, ensemble methods, and explainable AI (XAI) applied to preventive medicine.
 
 ## 🧠 Architecture
